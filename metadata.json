@@ -1,0 +1,9 @@
+{
+  "model_version": "1.0.0",
+  "trained_at": "2025-10-20T00:00:00Z",
+  "features": ["temperature", "pressure", "vibration", "flow_rate", "voltage", "current"],
+  "window_size": 60,
+  "scaler_type": "StandardScaler",
+  "anomaly_model": "IsolationForest",
+  "notes": "Auto-created metadata to resolve /model-info endpoint error"
+}
